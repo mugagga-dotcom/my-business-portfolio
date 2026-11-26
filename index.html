@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nabakka Mary — frontend developer and graphic designer. Projects, graphic design work, education and contact details." />
+    <title>Nabakka Mary | Frontend Developer &amp; Graphic Designer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5c9d'/%3E%3Ctext x='32' y='46' font-size='38' font-weight='700' text-anchor='middle' font-family='Georgia,serif' font-style='italic' fill='%232a0817'%3EN%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Caveat:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="nav__brand" href="#top">Nabakka Mary</a>
+      <input type="checkbox" id="menu-toggle" class="nav__check" aria-label="Open menu" />
+      <label for="menu-toggle" class="nav__toggle">Menu</label>
+      <nav class="nav__links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#design">Design</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <div class="wrap">
+        <section class="hero" id="top">
+          <div class="hero__text">
+            <p class="hero__role">Frontend developer and graphic designer</p>
+            <h1 class="hero__name">Hi, I'm Nabakka Mary.</h1>
+            <p class="hero__intro">
+              I build websites with React, and I design flyers, labels and
+              banners that people notice. I'm studying Computer Science and
+              working towards full-stack development.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#design">See my design work</a>
+              <a class="btn" href="#projects">See my projects</a>
+            </div>
+            <div class="hero__social">
+              <a href="https://github.com/mugagga-dotcom" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/nabakka-mary-7707463a0/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="mailto:marynabakka94@gmail.com">Email me</a>
+            </div>
+          </div>
+          <div class="hero__photo">
+            <img src="images/profile.jpg" alt="Portrait of Nabakka Mary" width="960" height="1280" />
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <!-- ================= ABOUT ================= -->
+        <section class="section" id="about">
+          <div class="section__head">
+            <h2>About me</h2>
+          </div>
+
+          <div class="about">
+            <p>
+              I'm <strong>Nabakka Mary</strong>. I'm studying for a Diploma in
+              Computer Science at Women's Institute of Technology and
+              Innovation (2025 – 2027). I build websites with HTML, CSS,
+              JavaScript and React, and I design in Adobe Illustrator and Adobe
+              Photoshop.
+            </p>
+            <p>
+              My design work includes flyers, newsletters, labels, business
+              cards, greeting cards, banners and magazine covers. I'm looking
+              for work in web development and graphic design, and I'm collecting
+              more certificates along the way.
+            </p>
+          </div>
+
+          <div class="skills">
+            <div class="card">
+              <h3>Web development</h3>
+              <ul class="chips">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Python</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Graphic design</h3>
+              <ul class="chips">
+                <li>Adobe Illustrator</li>
+                <li>Adobe Photoshop</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="interests">
+            <h3>The work I'm looking for</h3>
+            <ul class="chips chips--lg">
+              <li>Frontend Developer</li>
+              <li>Web Developer</li>
+              <li>Full-Stack Developer</li>
+              <li>Graphic Designer</li>
+              <li>UI/UX Designer</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section class="section" id="projects">
+          <div class="section__head">
+            <h2>My projects</h2>
+            <p>Two websites I've built. Open one to read more about it.</p>
+          </div>
+          <div class="projects">
+          <a class="project" href="project-umpl.html">
+            <div class="browser" aria-hidden="true">
+              <div class="browser__bar"><i></i><i></i><i></i><span>umpluganda.com</span></div>
+              <div class="browser__page"><b></b><u></u><u></u><u></u></div>
+            </div>
+            <div class="project__body">
+              <p class="project__type">Association website</p>
+              <h3>Uganda Media Presenters League website</h3>
+              <p>A multi-page React website for the Uganda Media Presenters League, a registered association of radio and TV presenters.</p>
+              <ul class="chips"><li>React</li><li>JavaScript</li><li>CSS</li></ul>
+              <span class="project__more">Read about this project</span>
+            </div>
+          </a>
+          <a class="project" href="project-portfolio.html">
+            <div class="browser" aria-hidden="true">
+              <div class="browser__bar"><i></i><i></i><i></i><span>my portfolio</span></div>
+              <div class="browser__page"><b></b><u></u><u></u><u></u></div>
+            </div>
+            <div class="project__body">
+              <p class="project__type">Portfolio</p>
+              <h3>Personal portfolio website</h3>
+              <p>This website: my profile, my projects and all my design work, with a page for every category.</p>
+              <ul class="chips"><li>HTML</li><li>CSS</li></ul>
+              <span class="project__more">Read about this project</span>
+            </div>
+          </a>
+          </div>
+        </section>
+
+        <!-- ================= GRAPHIC DESIGN ================= -->
+        <section class="section" id="design">
+          <div class="section__head">
+            <h2>My design work</h2>
+            <p>Pick a category to see everything in it.</p>
+          </div>
+          <div class="cats">
+          <a class="cat" href="flyers.html">
+            <img src="images/designs/thumbs/best-brothers-flyer.jpg" alt="" width="630" height="900" loading="lazy" />
+            <div class="cat__body"><strong>Flyers</strong><span>2 designs</span></div>
+          </a>
+          <a class="cat" href="newsletters.html">
+            <img src="images/designs/thumbs/wildfire-newsletter-1.jpg" alt="" width="597" height="842" loading="lazy" />
+            <div class="cat__body"><strong>Newsletters</strong><span>3 designs</span></div>
+          </a>
+          <a class="cat cat--dark" href="labels.html">
+            <img src="images/designs/thumbs/dragon-label.jpg" alt="" width="599" height="343" loading="lazy" />
+            <div class="cat__body"><strong>Label designs</strong><span>1 design</span></div>
+          </a>
+          <a class="cat cat--grey" href="business-cards.html">
+            <img src="images/designs/thumbs/best-brothers-business-card.jpg" alt="" width="640" height="782" loading="lazy" />
+            <div class="cat__body"><strong>Business cards</strong><span>2 designs</span></div>
+          </a>
+          <a class="cat" href="greeting-cards.html">
+            <img src="images/designs/thumbs/thank-you-card.jpg" alt="" width="640" height="896" loading="lazy" />
+            <div class="cat__body"><strong>Greeting cards</strong><span>2 designs</span></div>
+          </a>
+          <a class="cat" href="movie-covers.html">
+            <img src="images/designs/thumbs/spark-movie-cover.jpg" alt="" width="640" height="896" loading="lazy" />
+            <div class="cat__body"><strong>Movie covers</strong><span>1 design</span></div>
+          </a>
+          <a class="cat" href="pull-up-banners.html">
+            <img src="images/designs/thumbs/maria-creatives-banner.jpg" alt="" width="626" height="625" loading="lazy" />
+            <div class="cat__body"><strong>Pull-up banners</strong><span>1 design</span></div>
+          </a>
+          <a class="cat" href="mockups.html">
+            <img src="images/designs/thumbs/dragon-cans.jpg" alt="" width="640" height="538" loading="lazy" />
+            <div class="cat__body"><strong>Mockups</strong><span>3 designs</span></div>
+          </a>
+          <a class="cat" href="magazine-covers.html">
+            <img src="images/designs/thumbs/food-magazine-cover.jpg" alt="" width="596" height="842" loading="lazy" />
+            <div class="cat__body"><strong>Magazine covers</strong><span>1 design</span></div>
+          </a>
+          </div>
+        </section>
+
+        <!-- ================= EXPERIENCE ================= -->
+        <section class="section" id="experience">
+          <div class="section__head">
+            <h2>Work experience</h2>
+          </div>
+
+          <p class="empty">
+            I'm still building my work history. Until then, my projects and
+            design work show what I can do.
+          </p>
+
+          <!--
+          When you have a job, internship or volunteer role, delete the
+          paragraph above and use this instead:
+
+          <ul class="timeline">
+            <li>
+              <p class="timeline__period">2026</p>
+              <h3>Your job title</h3>
+              <p class="timeline__place">Company or organisation</p>
+              <p>What you did there.</p>
+            </li>
+          </ul>
+          -->
+        </section>
+
+        <!-- ================= EDUCATION AND CERTIFICATE ================= -->
+        <section class="section" id="education">
+          <div class="section__head">
+            <h2>Education and certificates</h2>
+          </div>
+
+          <div class="split">
+            <div>
+              <h3 class="sub">Where I'm studying</h3>
+              <div class="card">
+                <p class="card__meta">2025 – 2027 · Currently studying</p>
+                <h4>Diploma in Computer Science</h4>
+                <p>Women's Institute of Technology and Innovation</p>
+              </div>
+              <p class="note">I'm working towards more certificates.</p>
+            </div>
+
+            <div>
+              <h3 class="sub">My certificates</h3>
+              <a class="cert" href="certificates/getting-started-with-cisco-packet-tracer.pdf" target="_blank" rel="noreferrer" aria-label="Open the certificate as a PDF">
+                <img src="images/certificate.jpg" alt="Certificate awarded to Nabakka Mary for completing Getting Started with Cisco Packet Tracer" width="1680" height="1138" loading="lazy" />
+              </a>
+              <p class="cert-caption">
+                Getting Started with Packet Tracer, Cisco Networking Academy, completed 23 Sep 2026.
+                <a href="certificates/getting-started-with-cisco-packet-tracer.pdf" target="_blank" rel="noreferrer">Open the PDF</a>
+              </p>
+              <a class="cert" href="certificates/networking-basics.pdf" target="_blank" rel="noreferrer" aria-label="Open the Networking Basics certificate as a PDF">
+                <img src="images/certificate-networking-basics.jpg" alt="Certificate awarded to Nabakka Mary for completing Networking Basics" width="1680" height="1138" loading="lazy" />
+              </a>
+              <p class="cert-caption">
+                Networking Basics, Cisco Networking Academy, completed 24 Nov 2026.
+                <a href="certificates/networking-basics.pdf" target="_blank" rel="noreferrer">Open the PDF</a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="section" id="contact">
+          <div class="section__head">
+            <h2>Say hello</h2>
+            <p>Have a project, a design job or an opportunity? Write to me below or use the details beside it.</p>
+          </div>
+
+          <div class="split">
+            <ul class="contact__list">
+              <li>
+                <span>Email</span>
+                <a href="mailto:marynabakka94@gmail.com">marynabakka94@gmail.com</a>
+              </li>
+              <li>
+                <span>Phone</span>
+                <span><a href="tel:0759792988">0759792988</a> / <a href="tel:0762036019">0762036019</a></span>
+              </li>
+              <li>
+                <span>GitHub</span>
+                <a href="https://github.com/mugagga-dotcom" target="_blank" rel="noreferrer">mugagga-dotcom</a>
+              </li>
+              <li>
+                <span>LinkedIn</span>
+                <a href="https://www.linkedin.com/in/nabakka-mary-7707463a0/" target="_blank" rel="noreferrer">Nabakka Mary</a>
+              </li>
+            </ul>
+
+            <!-- This form opens the visitor's email app with the message filled in. -->
+            <form class="form" action="mailto:marynabakka94@gmail.com" method="post" enctype="text/plain">
+              <label>
+                Your name
+                <input type="text" name="Name" required autocomplete="name" />
+              </label>
+              <label>
+                Message
+                <textarea name="Message" rows="5" required></textarea>
+              </label>
+              <button class="btn btn--primary" type="submit">Send email</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Nabakka Mary</p>
+      <nav aria-label="Footer">
+        <a href="index.html#design">Design work</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </footer>
+    <script>
+      // Makes the name at the top write itself, one letter at a time.
+      // Without JavaScript, or if the visitor asks for less motion, the name just appears.
+      (function () {
+        var h = document.querySelector(".hero__name");
+        if (!h) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        var text = h.textContent.trim();
+        h.setAttribute("aria-label", text);
+        h.textContent = "";
+        var chars = [];
+        var words = text.split(" ");
+        words.forEach(function (w, i) {
+          var word = document.createElement("span");
+          word.className = "word";
+          word.setAttribute("aria-hidden", "true");
+          w.split("").forEach(function (ch) {
+            var c = document.createElement("span");
+            c.className = "c";
+            c.textContent = ch;
+            word.appendChild(c);
+            chars.push(c);
+          });
+          h.appendChild(word);
+          if (i < words.length - 1) h.appendChild(document.createTextNode(" "));
+        });
+        var caret = document.createElement("span");
+        caret.className = "caret";
+        caret.setAttribute("aria-hidden", "true");
+        var i = 0;
+        function step() {
+          if (i < chars.length) {
+            chars[i].classList.add("on");
+            chars[i].after(caret);
+            i++;
+            setTimeout(step, 85);
+          } else {
+            setTimeout(function () { caret.remove(); }, 2500);
+          }
+        }
+        setTimeout(step, 400);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Magazine covers by Nabakka Mary. A cover layout with a strong headline and one hero picture." />
+    <title>Magazine covers | Nabakka Mary</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5c9d'/%3E%3Ctext x='32' y='46' font-size='38' font-weight='700' text-anchor='middle' font-family='Georgia,serif' font-style='italic' fill='%232a0817'%3EN%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Caveat:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="nav__brand" href="index.html">Nabakka Mary</a>
+      <input type="checkbox" id="menu-toggle" class="nav__check" aria-label="Open menu" />
+      <label for="menu-toggle" class="nav__toggle">Menu</label>
+      <nav class="nav__links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#design" aria-current="page">Design</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page" id="top">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html#design">All design work</a></p>
+        <header class="page__head">
+          <h1>Magazine covers</h1>
+          <p>A cover layout with a strong headline and one hero picture. Click a picture to see it larger.</p>
+        </header>
+
+        <nav class="chips-nav" aria-label="Design categories">
+          <a href="flyers.html">Flyers</a>
+          <a href="newsletters.html">Newsletters</a>
+          <a href="labels.html">Label designs</a>
+          <a href="business-cards.html">Business cards</a>
+          <a href="greeting-cards.html">Greeting cards</a>
+          <a href="movie-covers.html">Movie covers</a>
+          <a href="pull-up-banners.html">Pull-up banners</a>
+          <a href="mockups.html">Mockups</a>
+          <a href="magazine-covers.html" aria-current="page">Magazine covers</a>
+        </nav>
+
+        <div class="gallery gallery--1">
+        <figure class="shot">
+          <a id="item-1" class="shot__link" href="#view-1" aria-label="View larger: The Food at Home cover">
+            <img src="images/designs/thumbs/food-magazine-cover.jpg" alt="The Food at Home cover" width="596" height="842" loading="lazy" />
+          </a>
+          <figcaption><strong>The Food at Home cover</strong><span>A home-cooking magazine cover</span></figcaption>
+        </figure>
+        </div>
+
+        <nav class="pager" aria-label="Other categories">
+          <a class="pager__prev" href="mockups.html"><span>Previous category</span><strong>Mockups</strong></a>
+        </nav>
+      </div>
+    </main>
+
+    <div class="lightbox" id="view-1" role="dialog" aria-label="The Food at Home cover">
+      <a class="lightbox__bg" href="#item-1" aria-label="Close"></a>
+      <figure class="lightbox__fig">
+        <img src="images/designs/food-magazine-cover.jpg" alt="The Food at Home cover" />
+        <figcaption>The Food at Home cover</figcaption>
+      </figure>
+      <a class="lightbox__btn lightbox__close" href="#item-1">Close</a>
+      
+      
+    </div>
+
+    <footer class="footer">
+      <p>© 2026 Nabakka Mary</p>
+      <nav aria-label="Footer">
+        <a href="index.html#design">Design work</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </footer>
+  </body>
+</html>

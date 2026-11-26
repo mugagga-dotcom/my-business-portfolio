@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A multi-page React website for the Uganda Media Presenters League, a registered association of radio and TV presenters." />
+    <title>Uganda Media Presenters League website | Nabakka Mary</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5c9d'/%3E%3Ctext x='32' y='46' font-size='38' font-weight='700' text-anchor='middle' font-family='Georgia,serif' font-style='italic' fill='%232a0817'%3EN%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Caveat:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="nav__brand" href="index.html">Nabakka Mary</a>
+      <input type="checkbox" id="menu-toggle" class="nav__check" aria-label="Open menu" />
+      <label for="menu-toggle" class="nav__toggle">Menu</label>
+      <nav class="nav__links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects" aria-current="page">Projects</a>
+        <a href="index.html#design">Design</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page" id="top">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html#projects">All projects</a></p>
+        <header class="page__head">
+          <h1>Uganda Media Presenters League website</h1>
+          <p>A multi-page React website for the Uganda Media Presenters League, a registered association of radio and TV presenters.</p>
+        </header>
+
+        <dl class="facts"><div><dt>Type</dt><dd>Association website</dd></div><div><dt>Built with</dt><dd>React</dd></div><div><dt>Status</dt><dd>Live</dd></div><div><dt>Built by</dt><dd>Nabakka Mary</dd></div></dl>
+
+        <div class="cta">
+          <a class="btn btn--primary" href="https://www.umpluganda.com/" target="_blank" rel="noreferrer">Visit the live website</a>
+        </div>
+
+        <div class="prose">
+          <h2>About the project</h2>
+          <p>
+            The Uganda Media Presenters League (UMPL) is a registered association
+            of radio and TV presenters in Uganda. I built its website with React,
+            using the association's own logo and its black, red and gold colours.
+          </p>
+          <h2>What's on the site</h2>
+          <ul>
+            <li>Home</li>
+            <li>About UMPL</li>
+            <li>Vision and Mission</li>
+            <li>Executive Committee</li>
+            <li>Contact Us</li>
+          </ul>
+          <h2>Built with</h2>
+          <ul class="chips"><li>React</li><li>JavaScript</li><li>CSS</li></ul>
+        </div>
+
+        <nav class="pager" aria-label="Other project">
+          <a class="pager__next" href="project-portfolio.html"><span>Next project</span><strong>Personal portfolio website</strong></a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Nabakka Mary</p>
+      <nav aria-label="Footer">
+        <a href="index.html#design">Design work</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </footer>
+  </body>
+</html>
